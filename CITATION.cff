@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use fps in your work, please cite it as below."
+type: software
+title: "fps: fast polynomials and power series modulo a prime"
+abstract: >-
+  A fast C++23 library for univariate polynomials and power series modulo a
+  prime, with kernels tuned per CPU target (scalar, SSE, AVX2, AVX-512, Zen 5, Arm).
+authors:
+  - family-names: Wu
+    given-names: Shangtong
+repository-code: "https://github.com/7ue9ueue/fps"
+license: MIT
+keywords:
+  - polynomials
+  - formal power series
+  - number theoretic transform
+  - NTT
+  - SIMD
+  - C++
