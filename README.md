@@ -162,3 +162,20 @@ Other compilers and versions are untested; C++23 is required. Known bugs:
 
 - GCC 15.2.0 miscompiles a reduction loop at `-O2` with AVX2 ([#183](https://github.com/7ue9ueue/fps/issues/183));
   fps works around it. 15.3.0 and 16.2.0 are right.
+
+## License and citing
+
+fps is under the [MIT License](LICENSE): use it, change it and ship it, in free or commercial work, as long as the
+copyright notice stays with the code.
+
+If fps helps your research or your project, please cite it. GitHub's "Cite this repository" button (from
+[`CITATION.cff`](CITATION.cff)) gives BibTeX and APA:
+
+```bibtex
+@software{wu_fps,
+  author = {Wu, Shangtong},
+  title  = {fps: a fast C++23 library for polynomials and power series modulo a prime},
+  url    = {https://github.com/7ue9ueue/fps},
+  year   = {2026}
+}
+```
